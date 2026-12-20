@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="सच्ची खबर अच्छी खबर — हिंदी समाचार पोर्टल">
+<title>सच्ची खबर अच्छी खबर | न्यूज़ पोर्टल</title>
+<style>
+:root{--red:#c5162e;--dark:#17212b;--muted:#667085;--bg:#f3f5f7;--line:#e5e9ee}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#17212b;font-family:Arial,"Noto Sans Devanagari",sans-serif}a{color:inherit}
+header{background:#fff;border-bottom:4px solid var(--red)}.head{max-width:1100px;margin:auto;padding:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-size:clamp(24px,4vw,36px);font-weight:900;color:var(--red)}.tag{font-size:13px;color:var(--muted);margin-top:3px}.editor{font-size:13px;color:#475467}
+nav{background:var(--dark);color:white;overflow:auto}nav .inner{max-width:1100px;margin:auto;display:flex;gap:22px;padding:12px 16px;white-space:nowrap}nav a{text-decoration:none;font-weight:700;font-size:14px}
+main{max-width:1100px;margin:20px auto;padding:0 16px}.ticker{background:var(--red);color:white;border-radius:7px;padding:12px 14px;font-weight:bold}.ticker b{background:white;color:var(--red);padding:4px 7px;border-radius:3px;margin-right:8px}
+.layout{display:grid;grid-template-columns:1.8fr 1fr;gap:16px;margin-top:16px}.panel,.hero,.news-card{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}.hero-art{height:210px;display:grid;place-items:center;background:linear-gradient(135deg,#263b54,#71869d);font-size:60px;color:white}.hero h1{font-size:25px;margin:16px}.hero p{margin:0 16px 16px;color:var(--muted);line-height:1.6}.panel{padding:16px}.panel h2{margin:0 0 12px;font-size:20px}.panel p{color:var(--muted);line-height:1.6}.section{font-size:22px;border-left:5px solid var(--red);padding-left:10px;margin:25px 0 14px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.news-card{padding:14px}.cat{font-size:12px;color:var(--red);font-weight:bold}.news-card h3{font-size:17px;line-height:1.45;margin:8px 0}.news-card p{font-size:14px;color:var(--muted);line-height:1.5;margin:0}.meta{font-size:12px;color:#89919d;margin-top:10px}
+button{border:0;border-radius:6px;padding:10px 14px;background:var(--red);color:white;font-weight:bold;cursor:pointer}button.secondary{background:#e9edf2;color:#243140}button.danger{background:#8b1e2d}.admin{margin-top:30px}.admin-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:bold;color:#344054}input,select,textarea{width:100%;border:1px solid #cfd6df;border-radius:6px;padding:11px;font:inherit;background:white}textarea{min-height:105px;resize:vertical}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.admin-list{display:grid;gap:9px;margin-top:14px}.admin-item{border:1px solid var(--line);border-radius:7px;padding:12px;display:flex;justify-content:space-between;gap:10px;align-items:center}.admin-item small{color:var(--muted)}.hint{background:#fff8e6;border:1px solid #f0d58c;border-radius:8px;padding:12px;color:#6b5315;font-size:13px;line-height:1.55;margin-top:12px}
+footer{background:var(--dark);color:#e6eaf0;text-align:center;padding:24px 16px;margin-top:35px;font-size:13px}
+@media(max-width:720px){.layout{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero-art{height:160px}.hero h1{font-size:21px}}
+</style>
+</head>
+<body>
+<header><div class="head"><div><div class="brand">सच्ची खबर अच्छी खबर</div><div class="tag">खबर वही, जो सच के करीब हो।</div></div><div class="editor">संपादक एवं संचालक: <b>Sani</b><br>मोबाइल: <a href="tel:+918318209638">8318209638</a><br><a href="https://wa.me/918318209638" target="_blank" rel="noopener">WhatsApp पर संपर्क करें</a><br><span id="today"></span></div></div></header>
+<nav><div class="inner"><a href="#home">होम</a><a href="#news">ताज़ा खबरें</a><a href="#up">उत्तर प्रदेश</a><a href="#prayagraj">प्रयागराज</a><a href="#country">देश</a><a href="#world">दुनिया</a><a href="#sports">खेल</a><a href="#jobs">रोजगार</a><a href="#admin">एडमिन पैनल</a></div></nav>
+<main id="home">
+<div class="ticker"><b>अपडेट</b> सच्ची खबर अच्छी खबर में आपका स्वागत है।</div>
+<div class="layout"><article class="hero"><div class="hero-art">📰</div><h1>सच्ची खबर अच्छी खबर</h1><p>आपका हिंदी समाचार पोर्टल। खबरों को प्रकाशित करने से पहले तथ्य और स्रोत की जाँच करें।</p></article>
+<aside class="panel"><h2>हमारा उद्देश्य</h2><p>निष्पक्ष, जिम्मेदार और सत्यापित समाचार पाठकों तक पहुँचाना।</p><p><b>संपादक:</b> Sani</p><p><b>वेबसाइट:</b> sachhikhabar24.in (रजिस्ट्रेशन बाकी)</p></aside></div>
+<h2 class="section" id="news">ताज़ा खबरें</h2><div class="cards" id="publicNews"><div class="news-card"><span class="cat">स्वागत</span><h3>आपकी पहली खबर का इंतज़ार है</h3><p>एडमिन पैनल से खबर लिखें और प्रकाशित करें।</p></div></div>
+<section class="admin" id="admin"><div class="admin-head"><h2 class="section">एडमिन पैनल · खबर प्रकाशित करें</h2><span class="cat">डेमो / लोकल सेव</span></div>
+<div class="panel"><form id="newsForm"><div class="formgrid">
+<div class="field"><label for="headline">खबर की हेडलाइन *</label><input id="headline" required maxlength="140" placeholder="खबर का शीर्षक लिखें"></div>
+<div class="field"><label for="category">कैटेगरी *</label><select id="category"><option>उत्तर प्रदेश</option><option>प्रयागराज</option><option>देश</option><option>दुनिया</option><option>खेल</option><option>मनोरंजन</option><option>रोजगार</option></select></div>
+<div class="field full"><label for="summary">खबर का विवरण *</label><textarea id="summary" required placeholder="खबर के तथ्य, स्थान और पूरी जानकारी लिखें"></textarea></div>
+<div class="field"><label for="source">स्रोत / पुष्टि का आधार</label><input id="source" placeholder="जैसे: आधिकारिक प्रेस विज्ञप्ति / विभागीय वेबसाइट"></div>
+<div class="field"><label for="author">रिपोर्टर का नाम</label><input id="author" value="Sani"></div>
+</div><div class="actions"><button type="submit">खबर प्रकाशित करें</button><button type="reset" class="secondary">फॉर्म साफ करें</button></div></form>
+<div class="hint"><b>महत्वपूर्ण:</b> यह शुरुआती डेमो है। खबरें केवल इसी ब्राउज़र/डिवाइस में सेव होती हैं। अभी इसमें सुरक्षित लॉगिन, सर्वर डेटाबेस, सार्वजनिक ऑनलाइन प्रकाशन या ऑटो न्यूज़ फीड जुड़ा नहीं है। वास्तविक वेबसाइट पर खबरें प्रकाशित करने से पहले इन्हें सेटअप करना होगा। बिना जाँच की खबर को तथ्य की तरह प्रकाशित न करें।</div>
+<h3 style="margin:20px 0 8px">आपकी सेव की गई खबरें</h3><div id="adminList" class="admin-list"><small>अभी कोई खबर सेव नहीं है।</small></div></div></section>
+</main>
+<footer>© <span id="year"></span> सच्ची खबर अच्छी खबर · संपादक एवं संचालक: Sani · मोबाइल: <a href="tel:+918318209638">8318209638</a> · <a href="https://wa.me/918318209638" target="_blank" rel="noopener">WhatsApp</a></footer>
+<script>
+const key='sacchiKhabarDemoArticles';
+const $=id=>document.getElementById(id);
+$('today').textContent=new Date().toLocaleDateString('hi-IN',{day:'numeric',month:'long',year:'numeric'});
+$('year').textContent=new Date().getFullYear();
+function load(){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return[]}}
+function save(items){localStorage.setItem(key,JSON.stringify(items))}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){const items=load();$('publicNews').innerHTML=items.length?items.slice().reverse().map(n=>`<article class="news-card"><span class="cat">${esc(n.category)}</span><h3>${esc(n.headline)}</h3><p>${esc(n.summary)}</p><div class="meta">${esc(n.date)} · ${esc(n.author||'Sani')}${n.source?' · स्रोत: '+esc(n.source):''}</div></article>`).join(''):'<div class="news-card"><span class="cat">स्वागत</span><h3>आपकी पहली खबर का इंतज़ार है</h3><p>एडमिन पैनल से खबर लिखें और प्रकाशित करें।</p></div>';
+$('adminList').innerHTML=items.length?items.slice().reverse().map(n=>`<div class="admin-item"><div><b>${esc(n.headline)}</b><br><small>${esc(n.category)} · ${esc(n.date)}</small></div><button class="danger" onclick="removeNews('${n.id}')">हटाएँ</button></div>`).join(''):'<small>अभी कोई खबर सेव नहीं है।</small>'}
+$('newsForm').addEventListener('submit',e=>{e.preventDefault();const items=load();items.push({id:String(Date.now()),headline:$('headline').value.trim(),category:$('category').value,summary:$('summary').value.trim(),source:$('source').value.trim(),author:$('author').value.trim()||'Sani',date:new Date().toLocaleString('hi-IN')});save(items);$('newsForm').reset();$('author').value='Sani';render();alert('खबर इस डिवाइस के ब्राउज़र में सेव हो गई है। यह अभी सार्वजनिक वेबसाइट पर ऑनलाइन प्रकाशित नहीं हुई है।')});
+function removeNews(id){save(load().filter(n=>n.id!==id));render()}
+render();
+</script>
+</body></html>
